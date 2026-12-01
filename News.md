@@ -1,0 +1,1 @@
+Merron presented at the annual CCNA conference in October 2026
